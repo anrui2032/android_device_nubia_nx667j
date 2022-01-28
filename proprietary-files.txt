@@ -876,7 +876,7 @@ vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so
 system/etc/sysconfig/qti_whitelist.xml
 system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
 system_ext/etc/sysconfig/qti_whitelist_system_ext.xml
-system_ext/lib64/lib-imsvideocodec.so
+system_ext/lib64/lib-imsvideocodec.so|bcf6baf1932ca868b4cc7859d5589ab85632629e
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so

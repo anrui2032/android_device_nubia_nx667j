@@ -55,10 +55,14 @@ fi
 
 function blob_fixup() {
     case "${1}" in
-    # Change soname for fingerprint.default.so.
-    vendor/lib64/hw/fingerprint.lahaina.so)
-        "${PATCHELF}" --set-soname "fingerprint.lahaina.so" "${2}"
-        ;;
+        # Add shim for missing symbol in lib-imsvt.so
+        system_ext/lib64/lib-imsvideocodec.so)
+            "${PATCHELF}" --add-needed "lib-imsvtshim.so" "${2}"
+            ;;
+        # Change soname for fingerprint.default.so.
+        vendor/lib64/hw/fingerprint.lahaina.so)
+            "${PATCHELF}" --set-soname "fingerprint.lahaina.so" "${2}"
+            ;;
     esac
 }
 
