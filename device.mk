@@ -303,8 +303,7 @@ PRODUCT_PACKAGES += \
     NubiaLineageSystemUI \
     NubiaSettings \
     NubiaSettingsProvider \
-    NubiaSystemUI \
-    aptxalsOverlay
+    NubiaSystemUI
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
