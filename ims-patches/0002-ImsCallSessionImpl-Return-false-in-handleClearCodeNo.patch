@@ -1,0 +1,29 @@
+From f6b991f796606712c2267c207f13f1d30ffaca45 Mon Sep 17 00:00:00 2001
+From: anrui2032 <anrui2032@gmail.com>
+Date: Sun, 30 Nov 2025 08:09:46 +0800
+Subject: [PATCH 2/2] ImsCallSessionImpl: Return false in handleClearCodeNotify
+ in any case
+
+Change-Id: I40df319f05469fc767c10bc0c11629719eec2dac
+---
+ smali/org/codeaurora/ims/ImsCallSessionImpl.smali | 4 +---
+ 1 file changed, 1 insertion(+), 3 deletions(-)
+
+diff --git a/smali/org/codeaurora/ims/ImsCallSessionImpl.smali b/smali/org/codeaurora/ims/ImsCallSessionImpl.smali
+index d685435..4a477e4 100644
+--- a/smali/org/codeaurora/ims/ImsCallSessionImpl.smali
++++ b/smali/org/codeaurora/ims/ImsCallSessionImpl.smali
+@@ -6129,9 +6129,7 @@
+     .param p1, "dc"    # Lorg/codeaurora/ims/DriverCallIms;
+ 
+     .line 3220
+-    invoke-static {}, Lcom/zte/PlatformConfig;->isMxtelProject()Z
+-
+-    move-result v0
++    const/4 v0, 0x0
+ 
+     if-eqz v0, :cond_4
+ 
+-- 
+2.39.5
+
