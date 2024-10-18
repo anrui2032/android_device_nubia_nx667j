@@ -23,9 +23,7 @@ PRODUCT_NAME := lineage_nx667j
 PRODUCT_GMS_CLIENTID_BASE := android-zte
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="CN_P875N02-user 11 RKQ1.210503.001 20220216.180439 release-keys" \
-    TARGET_DEVICE=P875N02 \
-    TARGET_PRODUCT=CN_P875N02
-
-# Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
-BUILD_FINGERPRINT := "nubia/CN_P875N02/P875N02:11/RKQ1.210503.001/20220216.180439:user/release-keys"
+    BuildDesc="CN_P875N02-user 11 RKQ1.210503.001 20220216.180439 release-keys" \
+    BuildFingerprint=nubia/CN_P875N02/P875N02:11/RKQ1.210503.001/20220216.180439:user/release-keys \
+    DeviceName=P875N02 \
+    DeviceProduct=CN_P875N02
