@@ -586,9 +586,9 @@ vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
 vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.override.so
 vendor/lib64/hw/sensors.hal.tof.so
-vendor/lib64/libFNVfbEngineHAL.so
+vendor/lib64/libFNVfbEngineHAL.so|cdcda4243bf955bad48e19e354948e2191840723
 vendor/lib64/libNubiaImageAlgorithmVD.so
-vendor/lib64/libZEffectLib.so
+vendor/lib64/libZEffectLib.so|79aa7b08c30b16dc75ba8651bb915e2aa9942132
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libarcsoft_beautyshot.so
 vendor/lib64/libarcsoft_dualcam_refocus_image.so
