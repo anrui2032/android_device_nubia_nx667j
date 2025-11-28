@@ -208,6 +208,7 @@ PRODUCT_PACKAGES += \
     fstab.default \
     fstab.default.vendor_ramdisk \
     init.class_main.sh \
+    init.fingerprint.gf95xx.rc \
     init.qcom.early_boot.sh \
     init.qcom.rc \
     init.qcom.sh \
@@ -215,6 +216,8 @@ PRODUCT_PACKAGES += \
     init.qcom.usb.sh \
     init.recovery.qcom.rc \
     init.target.rc \
+    init.vendor.rc \
+    init.vendor.usb.rc \
     ueventd.qcom.rc
 
 # Keymaster
@@ -390,9 +393,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.usb@1.3-service-qti
-
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/qcom/opensource/usb/etc
 
 # Update Engine
 PRODUCT_PACKAGES += \

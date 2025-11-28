@@ -507,6 +507,7 @@ vendor/lib64/libvidhance.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Charging
+vendor/bin/battery_record_daemon
 vendor/bin/hvdcp_opti
 vendor/bin/init.qti.chg_policy.sh
 vendor/etc/charger_fstab.qti
@@ -871,6 +872,7 @@ vendor/bin/hw/vendor.qti.hardware.perf@2.2-service
 vendor/bin/hw/vendor.qti.hardware.servicetracker@1.2-service
 vendor/bin/msm_irqbalance
 vendor/bin/poweropt-service
+vendor/etc/init/init.zte.cpuperf.rc
 vendor/etc/init/poweropt-service.rc
 vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc
 vendor/etc/init/vendor.qti.hardware.perf@2.2-service.rc
@@ -969,10 +971,13 @@ system_ext/etc/permissions/qti_permissions.xml
 system_ext/framework/qcrilhook.jar
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 vendor/bin/hw/qcrilNrd
+vendor/bin/init.ssdaemon_vendor.sh
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
+vendor/bin/ssdaemon_vendor
 vendor/etc/init/init-qcril-data.rc
 vendor/etc/init/qcrilNrd.rc
+vendor/etc/init/ssdaemon_vendor.rc
 vendor/etc/qcril_database/qcrilNr.db
 vendor/etc/qcril_database/upgrade/config/6.0_config.sql
 vendor/etc/qcril_database/upgrade/config/7.0_config.sql
@@ -1289,6 +1294,9 @@ vendor/app/TimeService/TimeService.apk
 vendor/bin/time_daemon
 vendor/etc/init/init.time_daemon.rc
 vendor/lib64/libtime_genoff.so
+
+# Touchscreen
+vendor/etc/init/touchscreen_zte.rc
 
 # VM
 vendor/bin/vmmgr

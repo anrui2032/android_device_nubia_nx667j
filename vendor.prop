@@ -170,7 +170,6 @@ ro.soc.manufacturer=QTI
 # USB
 sys.usb.mtp.batchcancel=1
 vendor.usb.diag.func.name=ffs
-vendor.usb.product_string=nubia Z30 Pro
 vendor.usb.use_ffs_mtp=1
 
 # WiFi
