@@ -271,10 +271,6 @@
     <!-- Flag indicating which package name can access the persistent data partition -->
     <string name="config_persistentDataPackageName">com.google.android.gms</string>
 
-    <!-- Enable overlays for location components. -->
-    <string name="config_comboNetworkLocationProvider">com.qualcomm.location</string>
-    <string name="config_networkLocationProviderPackageName">com.qualcomm.location</string>
-
     <!-- Telephony qualified networks service package name to bind to by default. -->
     <string name="config_qualified_networks_service_package">vendor.qti.iwlan</string>
 
