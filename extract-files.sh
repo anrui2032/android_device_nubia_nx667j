@@ -59,9 +59,9 @@ function blob_fixup() {
         system_ext/lib64/lib-imsvideocodec.so)
             "${PATCHELF}" --add-needed "lib-imsvtshim.so" "${2}"
             ;;
-        # Change soname for fingerprint.default.so.
+        # Change soname for fingerprint.gf95xx.default.so.
         vendor/lib64/hw/fingerprint.lahaina.so)
-            "${PATCHELF}" --set-soname "fingerprint.lahaina.so" "${2}"
+            sed -i 's/\x00libfingerprint.default.so\x00/\x00fingerprint.lahaina.so\x00\x00\x00\x00/' "${2}"
             ;;
     esac
 }
