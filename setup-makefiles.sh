@@ -8,8 +8,8 @@
 
 set -e
 
-DEVICE=sake
-VENDOR=asus
+DEVICE=nx667j
+VENDOR=nubia
 
 # Load extract_utils and do some sanity checks
 MY_DIR="${BASH_SOURCE%/*}"
