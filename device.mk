@@ -304,7 +304,6 @@ PRODUCT_PACKAGES += \
     NubiaSettings \
     NubiaSettingsProvider \
     NubiaSystemUI \
-    NubiaTelephony \
     aptxalsOverlay
 
 # Partitions
