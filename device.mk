@@ -349,6 +349,9 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.config@1.2.vendor \
     android.hardware.radio.deprecated@1.0.vendor
 
+PRODUCT_PACKAGES += \
+    libsqlite.vendor
+
 # Security
 BOOT_SECURITY_PATCH := 2021-12-05
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
