@@ -120,7 +120,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     fc0013.ko \
     fc2580.ko \
     fp_goodix.ko \
-    ftmmod.ko \
     hdmi_dlkm.ko \
     hid-aksys.ko \
     it913x.ko \
