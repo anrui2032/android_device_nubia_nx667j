@@ -551,9 +551,9 @@ vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
 vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.override.so
 vendor/lib64/hw/sensors.hal.tof.so
-vendor/lib64/libFNVfbEngineHAL.so|cdcda4243bf955bad48e19e354948e2191840723
+vendor/lib64/libFNVfbEngineHAL.so
 vendor/lib64/libNubiaImageAlgorithmVD.so
-vendor/lib64/libZEffectLib.so|79aa7b08c30b16dc75ba8651bb915e2aa9942132
+vendor/lib64/libZEffectLib.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libarcsoft_beautyshot.so
 vendor/lib64/libarcsoft_dualcam_refocus_image.so
@@ -774,7 +774,7 @@ vendor/lib64/libfastcvdsp_stub.so
 vendor/lib64/libfastcvopt.so
 
 # Fingerprint
-vendor/lib64/hw/fingerprint.gf95xx.default.so:vendor/lib64/hw/fingerprint.lahaina.so|f9fcb65227cf040ba3084cc6aa03bba4b185fe8d
+vendor/lib64/hw/fingerprint.gf95xx.default.so:vendor/lib64/hw/fingerprint.lahaina.so
 vendor/lib64/libgf_hal.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
 
@@ -854,14 +854,14 @@ vendor/lib64/vendor.zte.fingerprint.ifaahidl@1.0.so
 system/etc/sysconfig/qti_whitelist.xml
 system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
 system_ext/etc/sysconfig/qti_whitelist_system_ext.xml
-system_ext/lib64/lib-imsvideocodec.so|db663d352fabd8ca5b01e3bdaaf263c0c21a42d7
+system_ext/lib64/lib-imsvideocodec.so
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
 system_ext/lib64/lib-imsvtutils.so
 system_ext/lib64/libimscamera_jni.so
 system_ext/lib64/libimsmedia_jni.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.0.so
-system_ext/priv-app/ims/ims.apk|89977689c447153edba3649d383e7696ba61668d
+system_ext/priv-app/ims/ims.apk
 vendor/bin/ims_rtp_daemon
 vendor/bin/imsdaemon
 vendor/etc/init/dataadpl.rc
