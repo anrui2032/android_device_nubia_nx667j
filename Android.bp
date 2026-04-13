@@ -12,3 +12,10 @@ install_symlink {
     installed_location: "firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini",
     symlink_target: "/vendor/etc/wifi/wlan/WCNSS_qcom_cfg.ini",
 }
+
+prebuilt_hidl_interfaces {
+    name: "hidl_laser_interface",
+    interfaces: [
+        "vendor.zte.hardware.laser@1.0::ILaser",
+    ],
+}
